@@ -1,0 +1,27 @@
+# Данные (архив ~800 МБ и распакованная папка)
+Fruit-Images-Dataset-master/
+fruits360.zip
+*.zip
+
+# Полная модель ~550 МБ - сверх лимита GitHub 100 МБ на файл.
+# Публикуются только vgg16_tl_head.npz и class_names.txt (см. README).
+*.keras
+!models/vgg16_tl_head.npz
+
+# Кеши датасетов (если включать .cache("файл"))
+cache_*
+*.cache
+.cache/
+
+# Служебное
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+theme10_results/
+repo_head.npz
+class_names.txt.bak
+
+# Версии ноутбука после прогонов (в git уходит одна каноническая копия)
+notebooks/*_2.ipynb
+notebooks/*_executed.ipynb
