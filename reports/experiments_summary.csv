@@ -1,0 +1,4 @@
+model,test_loss,test_accuracy,train_seconds,epochs,precision_macro,recall_macro,f1_macro,f1_weighted
+vgg16_tl_finetuned,0.142,0.9833,1925.4,5,,,,
+vgg16_tl,0.1812,0.9845,4990.7,15,0.9852,0.9847,0.984,0.9843
+vgg19_tl,0.2675,0.9618,1825.6,10,,,,

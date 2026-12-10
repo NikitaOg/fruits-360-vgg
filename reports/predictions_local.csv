@@ -1,0 +1,6 @@
+path,truth,pred,conf,verdict
+Fruit-Images-Dataset-master/Test/Apple Pink Lady/219_100.jpg,Apple Pink Lady,Apple Pink Lady,1.0,OK
+Fruit-Images-Dataset-master/Test/Onion White/100_100.jpg,Onion White,Onion White,1.0,OK
+Fruit-Images-Dataset-master/Test/Apple Crimson Snow/100_100.jpg,Apple Crimson Snow,Apple Crimson Snow,1.0,OK
+Fruit-Images-Dataset-master/Test/Tangelo/100_100.jpg,Tangelo,Tangelo,1.0,OK
+Fruit-Images-Dataset-master/Test/Pear Kaiser/0_100.jpg,Pear Kaiser,Pear Kaiser,1.0,OK

@@ -1,0 +1,2 @@
+model,test_loss,test_accuracy,train_seconds,epochs
+vgg16_tl_finetuned,0.142,0.9833,1925.4,5

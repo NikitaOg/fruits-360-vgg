@@ -1,0 +1,2 @@
+model,test_loss,test_accuracy,precision_macro,recall_macro,f1_macro,f1_weighted,train_seconds,epochs
+vgg16_tl,0.1812,0.9845,0.9852,0.9847,0.984,0.9843,4990.7,15

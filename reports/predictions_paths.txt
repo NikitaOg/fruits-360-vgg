@@ -1,0 +1,5 @@
+Fruit-Images-Dataset-master/Test/Apple Pink Lady/219_100.jpg	Apple Pink Lady
+Fruit-Images-Dataset-master/Test/Onion White/100_100.jpg	Onion White
+Fruit-Images-Dataset-master/Test/Apple Crimson Snow/100_100.jpg	Apple Crimson Snow
+Fruit-Images-Dataset-master/Test/Tangelo/100_100.jpg	Tangelo
+Fruit-Images-Dataset-master/Test/Pear Kaiser/0_100.jpg	Pear Kaiser

@@ -1,0 +1,2 @@
+model,test_loss,test_accuracy,train_seconds,epochs
+vgg19_tl,0.2675,0.9618,1825.6,10

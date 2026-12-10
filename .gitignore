@@ -3,10 +3,10 @@ Fruit-Images-Dataset-master/
 fruits360.zip
 *.zip
 
-# Полная модель ~550 МБ - сверх лимита GitHub 100 МБ на файл.
-# Публикуются только vgg16_tl_head.npz и class_names.txt (см. README).
+# Модели сверх лимита GitHub 100 МБ на файл в git не идут.
+# Публикуются: best_vgg16_tl.keras (60 МБ), vgg16_tl_head.npz, class_names.txt.
 *.keras
-!models/vgg16_tl_head.npz
+!models/best_vgg16_tl.keras
 
 # Кеши датасетов (если включать .cache("файл"))
 cache_*

@@ -1,0 +1,1 @@
+model=vgg16_tl;seconds=4990.73;epochs=15
